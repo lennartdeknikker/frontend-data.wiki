@@ -13,3 +13,7 @@ Right now, the interaction entails:
 - It would be nice to show the list of statues found at the locations in a more interesting way.
   - I could take the time to make a timeline and show the selected objects there. Maybe add the possibility to scroll through the timeline and show images of those objects below.
 - Since I programmed the application in a way that makes it not that hard to have it show different objects, I would like to have users be able to select different objects and update the map accordingly.
+
+![first sketch](https://github.com/lennartdeknikker/frontend-data/blob/master/wiki-resources/sketches/sketch%201.jpeg)
+After coming up with these ideas, I worked out this sketch to get an idea of what the application would look like after adding those interactions.
+I also wrote down some issues to split the process up in more comprehensible parts.
