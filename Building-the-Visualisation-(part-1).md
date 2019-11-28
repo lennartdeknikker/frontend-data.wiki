@@ -99,7 +99,7 @@ function zoomHandler() {
 }
 ```
 and adding `scaleExtent` as a property of a new object called `render` embedded in the settings object:
-```
+```js
 const settings = {
   init: {
     endpoint: "https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-29/sparql",
@@ -113,7 +113,7 @@ const settings = {
 ```
 ## Adding Mouse Over and Click Interaction
 Next I rewrote the mouse over and mouse out functions to change the colors according to the Volkenkunde color scheme:
-```
+```js
 function mouseOverHandler(d, i) {
   let element = d3.select(this);
   if (element.attr('fill') !== '#00aaa0') {
@@ -137,7 +137,7 @@ function areaClickHandler(d) {
 ```
 ## Adding Zoom Buttons
 Another functionality that's shown in the example is zooming by clicking on two buttons. At first I didn't see any improvement in adding that functionality, but it might come in handy when showing the application on different devices, so I added the buttons to my html and copied the code responsible for zooming like that from the example. I just needed to make some changes in the zoomSteps, but that was not too hard since the function was already written to have adjustable zoomsteps.:
-```
+```js
 // makes it possible to zoom on click with adjustable steps
 d3.select('#btn-zoom--in').on('click', () => clickToZoom(2));
 d3.select('#btn-zoom--out').on('click', () => clickToZoom(.5));
