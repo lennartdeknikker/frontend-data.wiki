@@ -1,5 +1,7 @@
 # Defined in datapoints.js
 
+## renderDataPoints()
+
 First, data points were rendered by this function:
 
 ```js
@@ -57,5 +59,36 @@ Lastly, I use `exit()` and `remove()` to delete superfluous circles when the new
 
 ```js
 	datapoints.exit().remove();
+}
+```
+
+## UpdateDataPoints()
+
+Now the update pattern to render data is in place, I needed to rewrite the function that updates the data points.
+This function checks if there's a group containing data points and creates one if there isn't one there already.
+
+```js
+// If necessary creates a new group for drawing datapoints,
+function updateDataPoints(endpoint, query, g, projection, settings) {
+	if (!document.querySelector('.g-datapoints')) {
+		g.append('g').attr('class', 'g-datapoints');
+	}
+```
+
+Then the function uses the query to get the data from the endpoint and calls the `renderDataPoints()` function on the then transformed data:
+
+```js
+	// then obtains new data from the server,
+	d3.json(`${endpoint}?query=${encodeURIComponent(query)}&format=json`).then(
+		objects => {
+			// then (re)renders the datapoints.
+			renderDataPoints(
+				transformData(objects.results.bindings, settings),
+				g,
+				projection,
+				settings
+			);
+		}
+	);
 }
 ```
