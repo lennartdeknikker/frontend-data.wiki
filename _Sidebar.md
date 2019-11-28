@@ -10,6 +10,7 @@
 * [Implementing a bundler and seperating concerns][bundler]
 ### Tweaking functionalities
 * [Zoom][zoom]
+* [Search][search]
 ## Reflection
 * [Working with D3][Working with D3]
 
@@ -22,6 +23,8 @@
 
 [Building1]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-1)
 [bundler]: https://github.com/lennartdeknikker/frontend-data/wiki/Implementing-a-bundler-and-separating-concerns
+
 [zoom]: https://github.com/lennartdeknikker/frontend-data/wiki/Zoom
+[search]: https://github.com/lennartdeknikker/frontend-data/wiki/Search
 
 [Working With D3]: https://github.com/lennartdeknikker/frontend-data/wiki/Working-with-D3
