@@ -5,8 +5,9 @@
 * [Concept][concept]
 * [Screenshots][screenshots]
 * [Used Data and SPARQL Queries][Data and SPARQL queries]
-* [Building the Visualisation (1)][Building1]
-* [Building the Visualisation (2)][Building2]
+## Building the visulisation
+* [Setting up the basic elements for interaction][Building1]
+* [Separation and tweaking of functionalities][Building2]
 ## Reflection
 * [Working with D3][Working with D3]
 
