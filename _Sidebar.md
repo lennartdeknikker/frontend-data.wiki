@@ -20,7 +20,7 @@
 [Data and SPARQL queries]: https://github.com/lennartdeknikker/frontend-data/wiki/Used-Data-and-SPARQL-Queries
 
 [Building1]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-1)
-[bundler]: https://github.com/lennartdeknikker/frontend-data/wiki/Implementing-a-bunder-and-separating-concerns
+[bundler]: https://github.com/lennartdeknikker/frontend-data/wiki/Implementing-a-bundler-and-separating-concerns
 [Building2]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-2)
 
 [Working With D3]: https://github.com/lennartdeknikker/frontend-data/wiki/Working-with-D3
