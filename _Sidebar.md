@@ -5,8 +5,8 @@
 * [Concept][concept]
 * [Screenshots][screenshots]
 * [Used Data and SPARQL Queries][Data and SPARQL queries]
-* [Building the Visualisation][Building the Visualisation]
-* [Building the Visualisation][Building the Visualisation]
+* [Building the Visualisation (part 1)][Building1]
+* [Building the Visualisation (part 2)][Building2]
 ## Reflection
 * [Working with D3][Working with D3]
 
@@ -16,7 +16,7 @@
 [concept]: https://github.com/lennartdeknikker/frontend-data/wiki/Concept
 [screenshots]: https://github.com/lennartdeknikker/frontend-data/wiki/Screenshots
 [Data and SPARQL queries]: https://github.com/lennartdeknikker/frontend-data/wiki/Used-Data-and-SPARQL-Queries
-[Building the Visualisation (part 1)]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-1)
-[Building the Visualisation (part 2)]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-2)
+[Building1]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-1)
+[Building2]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-2)
 
 [Working With D3]: https://github.com/lennartdeknikker/frontend-data/wiki/Working-with-D3
