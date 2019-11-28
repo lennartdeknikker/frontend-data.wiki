@@ -8,6 +8,7 @@
 ## Building the visulisation
 * [Setting up the basic elements for interaction][Building1]
 * [Implementing a bundler and seperating concerns][bundler]
+### Tweaking functionalities
 * [Separation and tweaking of functionalities][Building2]
 ## Reflection
 * [Working with D3][Working with D3]
