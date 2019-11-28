@@ -156,7 +156,7 @@ d3.json(endpoint + "?query=" + encodeURIComponent(query) + "&format=json")
 .then(objects => { renderObjects(objects.results.bindings) })
 ```
 Now I need to write the `renderObjects()` function. I started off copying the code to render the map and embedding that in the new function. Doing the Lynda tutorial on d3 I learnt how to draw circles using data. I used that to rewrite the function like this. I added attributes to reflect the coordinates and placenames in html data-attributes. That way it's easier what point corresponds with what data.
-```
+```js
 function renderObjects(objects) {
   g
   .append('g')
