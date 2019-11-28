@@ -11,7 +11,7 @@
 ### Tweaking functionalities
 * [Zoom][zoom]
 * [Search][search]
-* [Data points[datapoints]
+* [Data points]
 ## Reflection
 * [Working with D3][Working with D3]
 
@@ -27,6 +27,6 @@
 
 [zoom]: https://github.com/lennartdeknikker/frontend-data/wiki/Zoom
 [search]: https://github.com/lennartdeknikker/frontend-data/wiki/Search
-[datapoints]: https://github.com/lennartdeknikker/frontend-data/wiki/Datapoints
+[Data points]: https://github.com/lennartdeknikker/frontend-data/wiki/Datapoints
 
 [Working With D3]: https://github.com/lennartdeknikker/frontend-data/wiki/Working-with-D3
