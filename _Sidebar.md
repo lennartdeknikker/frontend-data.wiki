@@ -9,7 +9,7 @@
 * [Setting up the basic elements for interaction][Building1]
 * [Implementing a bundler and seperating concerns][bundler]
 ### Tweaking functionalities
-* [Separation and tweaking of functionalities][Building2]
+* [Zoom][zoom]
 ## Reflection
 * [Working with D3][Working with D3]
 
@@ -22,6 +22,6 @@
 
 [Building1]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-1)
 [bundler]: https://github.com/lennartdeknikker/frontend-data/wiki/Implementing-a-bundler-and-separating-concerns
-[Building2]: https://github.com/lennartdeknikker/frontend-data/wiki/Building-the-Visualisation-(part-2)
+[zoom]: https://github.com/lennartdeknikker/frontend-data/wiki/Zoom
 
 [Working With D3]: https://github.com/lennartdeknikker/frontend-data/wiki/Working-with-D3
