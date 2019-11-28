@@ -5,8 +5,8 @@
 * [Concept][concept]
 * [Screenshots][screenshots]
 * [Used Data and SPARQL Queries][Data and SPARQL queries]
-* [Building the Visualisation (part 1)][Building1]
-* [Building the Visualisation (part 2)][Building2]
+* [Building the Visualisation (1)][Building1]
+* [Building the Visualisation (2)][Building2]
 ## Reflection
 * [Working with D3][Working with D3]
 
