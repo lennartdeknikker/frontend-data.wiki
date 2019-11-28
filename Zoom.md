@@ -1,4 +1,4 @@
-# zoom.js
+# Defined in zoom.js
 This file exports two functions: 
 - `addZoomToSvg()` used in `index.js`
 - `adjustCirclesToZoomLevel()` called on zoom events and used in `datapoints.js` to render the right circle radius when the points are rendered first.
