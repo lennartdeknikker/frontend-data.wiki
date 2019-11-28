@@ -3,7 +3,24 @@ This file exports two functions:
 - `addZoomToSvg()` used in `index.js`
 - `adjustCirclesToZoomLevel()` called on zoom events and used in `datapoints.js` to render the right circle radius when the points are rendered first.
 
-# AddZoomToSvg()
+## Adding zoom to the SVG
+### AddZoomToSvg()
+```js
+// adds zoom functionality to the svg using the functions above.
+async function addZoomToSvg(settings, svg) {
+	const svgWithZoom = createZoomObject(settings).then(zoom => {
+		const zoomGroup = svg.call(zoom).append('g');
+		const zoomGroupWithHandlers = addZoomHandlers(
+			zoom,
+			zoomGroup,
+			settings,
+			svg
+		);
+		return zoomGroupWithHandlers;
+	});
+	return svgWithZoom;
+}
+```
 This function first creates an object `zoom` using the `scaleExtent` defined in `settings.json`.
 ```js
 async function createZoomObject(settings) {
@@ -11,7 +28,8 @@ async function createZoomObject(settings) {
 	return zoom;
 }
 ```
-# addZoomHandlers()
+## Adding handlers
+### addZoomHandlers()
 Then handlers are added to accommodate zoom functionality on events:
 ```js
 function addZoomHandlers(zoom, zoomGroup, settings, svg) {
@@ -47,7 +65,8 @@ function addZoomHandlers(zoom, zoomGroup, settings, svg) {
 ```
 The function `clickToZoom()` is used to make it possible to zoom by using the buttons as well as zooming in by scrolling. `resetProjection` makes the projection reset when the user goes back to using the search input to search for different objects.
 
-# adjustCirclesToZoomLevel()
+Adjusting data point circles to the zoom level
+### adjustCirclesToZoomLevel()
 As you can see in `addZoomHandlers()`, the before mentioned `adjustCirclesToZoomLevel()` function is called on each zoom event. This function has a few helper functions to obtain the extent in radius, depending on the zoom-level and to calculate the factor by which the data needs to be multiplied to get the right radius.
 
 When those variables are calculated, the function then calls two functions to both change the radius for each circle as well as the opacity, based on how far a user has zoomed in/out at that moment.
@@ -62,7 +81,7 @@ function adjustCirclesToZoomLevel(zoomLevel, zoomGroup, settings) {
 	changeCircleOpacity(zoomGroup, zoomLevel, maxZoomLevel);
 }
 ```
-## Helper function 1:   calculateRadiusExtent()
+#### Helper function 1:   calculateRadiusExtent()
 This first helper function uses a formula I broke my head on for an hour to calculate a minimum and maximum radius extent, based on the current zoom level. When the user zooms in 7 times or more, the radius of the circle returned, is either 1 or 2.5, depending on what side of the median the amount of objects is at. This results in smaller circles that make it easier to pinpoint the location when zoomed in at the maximum level.
 ```js
 // calculates the extent of the circle radius.
@@ -72,7 +91,7 @@ function calculateRadiusExtent(zoomLevel) {
 	return [min, max];
 }
 ```
-## Helper function 2: calculateFactor()
+#### Helper function 2: calculateFactor()
 This second helper function calculates the factor by which the radius needs to be multiplied in order to get the right radius. This function uses the radius extent supplied by the previous helper function and the data extent provided in `settings.json`.
 ```js
 // calculates the factor on which to transform the size of the circles.
@@ -83,7 +102,8 @@ function calculateFactor(minRadius, maxRadius, settings) {
 	);
 }
 ```
-# changeCircleRadius()
+## changing the radius of the data point circles
+### changeCircleRadius()
 This function uses the factor and radius extent provided by the helper function to change the radius for all circles shown on the map. When the result is bigger or smaller than the min or max radius, respectively either is returned. I also added a transition to have the circles change in size gradually.
 ```js
 // changes the radius of the datapoint circles according to zoomlevel.
@@ -102,7 +122,8 @@ function changeCircleRadius(g, factor, minRadius, maxRadius) {
 		});
 }
 ```
-# changeCircleOpacity()
+## Changing the opacity of the data point circles on zooming in
+### changeCircleOpacity()
 This function then changes the opacity of all datapoints according to the zoom level. When zoomed in more than halfway the maximum zoomlevel, the opacity is set to 1 again. I did that for the same reason the radius gets smaller when zoomed in at the maximum. Users can then see clearly at what location the data is pinpointed.
 ```js
 // changes the opacity of the datapoint circles according to zoomlevel.
