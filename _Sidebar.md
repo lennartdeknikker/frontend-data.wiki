@@ -1,6 +1,5 @@
 # Documentation
 * [Introduction][introduction]
-* [Course Log][Course Log]
 ## Project Info
 * [Concept][concept]
 * [Screenshots][screenshots]
