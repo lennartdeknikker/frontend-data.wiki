@@ -212,6 +212,7 @@ Later on, when I tweaked one of the examples to work with my own data, I got som
 ## Additional Findings
 D3 is an amazing library with an insane amount of functionalities. It takes time to get to know what functions are available, but the documentation is really clear about all functionalities and there's a big community that shares their findings and methods. I'd like to work more often with this library, because when you get the hang of it, it becomes really easy to visualise bigger data sets exactly like you want to.
 
+# Updating D3 elements
 To update data points in D3, there's an update pattern that's commonly used to get your data in, delete superfluous elements or create new elements if there's more data. 
 ## Binding data
 To bind your data to elements in d3, you can use `d3.data()`. In my case, the update pattern then starts like this.
