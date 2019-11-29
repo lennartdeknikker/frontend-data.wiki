@@ -72,5 +72,5 @@ The pattern I used, found on d3InDepth is a bit outdated. The new pattern propos
       update => update.attr(),
       exit => exit.attr()
 ```
-The first question I would ask, was: why would you want to manipulate the exit selection if you remove it anyways. The reason for that is enabling you to add different transitions on this selection, so the elements don't just disappear anymore. You can make those disappear gradually now.
+The first question I would ask, was: why would you want to manipulate the exit selection if you remove it anyways. It's there because it enables you to add different transitions on this selection, so the elements don't just disappear anymore. You can make those disappear gradually now.
 
